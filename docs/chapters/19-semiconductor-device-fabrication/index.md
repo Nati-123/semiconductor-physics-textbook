@@ -349,7 +349,7 @@ flowchart LR
 !!! example "Worked Example 5 — Implantation Projected Range"
     A phosphorus implant has projected range \(R_p=0.15\ \mu\text{m}\) and straggle \(\Delta R_p=0.05\ \mu\text{m}\), with dose \(1\times10^{13}\ \text{cm}^{-2}\). Find the peak concentration and the concentration at the surface (\(x=0\)).
 
-    **Solution:** Peak (at \(x=R_p\)): \(N_{peak}=\text{Dose}/(\sqrt{2\pi}\Delta R_p)=(1\times10^{13})/[(2.507)(0.05\times10^{-4}\ \text{cm})]\approx8.0\times10^{17}\ \text{cm}^{-3}\). At the surface, \((x-R_p)=-R_p=-0.15\ \mu\text{m}\), three standard deviations from the peak: \(N(0)=N_{peak}\exp(-R_p^2/2\Delta R_p^2)=N_{peak}\exp(-4.5)\approx8.9\times10^{-3}N_{peak}\approx7.1\times10^{15}\ \text{cm}^{-3}\) — the profile has fallen by more than two orders of magnitude at the surface, confirming the implant is buried well below it.
+    **Solution:** Peak (at \(x=R_p\)): \(N_{peak}=\text{Dose}/(\sqrt{2\pi}\Delta R_p)=(1\times10^{13})/[(2.507)(0.05\times10^{-4}\ \text{cm})]\approx8.0\times10^{17}\ \text{cm}^{-3}\). At the surface, \((x-R_p)=-R_p=-0.15\ \mu\text{m}\), three standard deviations from the peak: \(N(0)=N_{peak}\exp(-R_p^2/2\Delta R_p^2)=N_{peak}\exp(-4.5)\approx1.1\times10^{-2}N_{peak}\approx8.9\times10^{15}\ \text{cm}^{-3}\) — the profile has fallen by about two orders of magnitude at the surface, confirming the implant is buried well below it.
 
 !!! question "Concept Check"
     Why must every ion implantation step be followed by an annealing step, while a diffusion doping step technically does not require one?
@@ -530,7 +530,7 @@ See the [Chapter 19 Glossary](glossary.md) for full definitions of every term in
 !!! example "Worked Example 10 — Yield-Driven Die Size Decision"
     Using the same defect density as Worked Example 7 (\(D_0=0.5\ \text{defects/cm}^2\)), a chip designer is deciding between a single large die of area \(4\ \text{cm}^2\) or splitting the same function across four smaller dies of area \(1\ \text{cm}^2\) each (assume the four small dies must all be non-defective to form one working unit). Compare the two approaches' effective yields.
 
-    **Solution:** Single large die: \(Y=e^{-(0.5)(4)}=e^{-2}\approx0.135\). Four small dies, all required good: \(Y_{single,1cm^2}=e^{-(0.5)(1)}=e^{-0.607}\approx0.607\); requiring all four independently: \(Y_{total}=(0.607)^4\approx0.136\). The two approaches give nearly identical effective yield here — illustrating that splitting a fixed total area into smaller dies mainly helps when the smaller dies can be used individually (so a defective one is simply discarded) rather than when all of them must work together.
+    **Solution:** Single large die: \(Y=e^{-(0.5)(4)}=e^{-2}\approx0.135\). Four small dies, all required good: \(Y_{single,1cm^2}=e^{-(0.5)(1)}=e^{-0.5}\approx0.607\); requiring all four independently: \(Y_{total}=(0.607)^4\approx0.136\). The two approaches give the same effective yield (\(e^{-2}\) either way, since independent Poisson yields multiply) — illustrating that splitting a fixed total area into smaller dies mainly helps when the smaller dies can be used individually (so a defective one is simply discarded) rather than when all of them must work together.
 
 ## Interactive Chapter Walkthrough
 

@@ -370,7 +370,7 @@ The same formula, with the appropriate hole effective mass, estimates an accepto
 [Full MicroSim documentation →](../../sims/hydrogenic-ionization-energy-calculator/index.md)
 
 !!! example "Worked Example 5 — Computing a Hydrogenic Ionization Energy"
-    Using silicon's density-of-states electron effective mass \(m^*=0.26\,m_0\) and relative dielectric constant \(\varepsilon_r=11.7\), estimate the donor ionization energy.
+    Using silicon's conductivity electron effective mass \(m^*=0.26\,m_0\) (the appropriate mass for a donor electron orbiting its ion) and relative dielectric constant \(\varepsilon_r=11.7\), estimate the donor ionization energy.
 
     **Solution:**
 

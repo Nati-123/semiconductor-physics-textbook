@@ -120,7 +120,7 @@ See also: [Technology Scaling and Moore's Law](#technology-scaling-and-moores-la
 
 Wide-bandgap devices built from silicon carbide (\(E_g\approx3.3\ \text{eV}\)), valued for high critical field and high thermal conductivity in high-voltage power converters and electric vehicle drivetrains.
 
-**Example:** At a 1200 V breakdown rating, SiC achieves roughly 400 times lower specific on-resistance than silicon, due to its much higher critical field entering the on-resistance formula cubed.
+**Example:** At a 1200 V breakdown rating, SiC achieves roughly 340 times lower specific on-resistance than silicon, due to its much higher critical field entering the on-resistance formula cubed.
 
 See also: [Wide-Bandgap Semiconductors](#wide-bandgap-semiconductors), [Gallium Nitride Devices](#gallium-nitride-devices).
 

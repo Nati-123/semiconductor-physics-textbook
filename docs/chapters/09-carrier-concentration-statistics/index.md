@@ -216,10 +216,10 @@ This single number — combining band gap, both effective masses, and temperatur
     \]
 
     \[
-    n_i \approx (1.71\times10^{19})(3.9\times10^{-10}) \approx 6.6\times10^{9}\ \text{cm}^{-3}
+    n_i \approx (1.71\times10^{19})(4.1\times10^{-10}) \approx 7.0\times10^{9}\ \text{cm}^{-3}
     \]
 
-    This lands close to (though not exactly at) the commonly-quoted value \(n_i\approx9.65\times10^{9}\ \text{cm}^{-3}\) used elsewhere in this book — the small difference comes entirely from rounding \(E_g\) and the effective masses to three significant figures. Because \(n_i\) depends on \(E_g\) through \(e^{-E_g/2k_BT}\), even a \(0.01\) eV change in \(E_g\) changes the result by over 20% — the same exponential sensitivity flagged all the way back in Chapter 1.
+    This lands close to (though not exactly at) the commonly-quoted value \(n_i\approx9.65\times10^{9}\ \text{cm}^{-3}\) used elsewhere in this book — the difference comes from the particular \(E_g\), \(N_C\), and \(N_V\) values chosen (later chapters use the round value \(1.5\times10^{10}\ \text{cm}^{-3}\) instead). Because \(n_i\) depends on \(E_g\) through \(e^{-E_g/2k_BT}\), even a \(0.01\) eV change in \(E_g\) changes the result by over 20% — the same exponential sensitivity flagged all the way back in Chapter 1.
 
 ## The Mass Action Law
 
@@ -322,13 +322,13 @@ See the [Chapter 9 Glossary](glossary.md) for full definitions of every term int
     **Solution:**
 
     \[
-    p_0 = N_Ve^{-(E_F-E_V)/k_BT} = (1.04\times10^{19})e^{-0.35/0.0259} \approx (1.04\times10^{19})(7.85\times10^{-6}) \approx 8.2\times10^{13}\ \text{cm}^{-3}
+    p_0 = N_Ve^{-(E_F-E_V)/k_BT} = (1.04\times10^{19})e^{-0.35/0.0259} \approx (1.04\times10^{19})(1.35\times10^{-6}) \approx 1.4\times10^{13}\ \text{cm}^{-3}
     \]
 
 !!! example "Worked Example 5 — Verifying the Mass Action Law Numerically"
-    Using the results of Worked Example 1 (\(n_0\approx1.24\times10^{16}\ \text{cm}^{-3}\)) and Worked Example 4 (\(p_0\approx8.2\times10^{13}\ \text{cm}^{-3}\)), check whether \(n_0p_0\approx n_i^2\) for silicon at 300 K.
+    Using the results of Worked Example 1 (\(n_0\approx1.24\times10^{16}\ \text{cm}^{-3}\)) and Worked Example 4 (\(p_0\approx1.4\times10^{13}\ \text{cm}^{-3}\)), check whether \(n_0p_0\approx n_i^2\) for silicon at 300 K.
 
-    **Solution:** \(n_0p_0\approx(1.24\times10^{16})(8.2\times10^{13})\approx1.02\times10^{30}\ \text{cm}^{-6}\). Comparing to \(n_i^2\approx(9.65\times10^9)^2\approx9.3\times10^{19}\ \text{cm}^{-6}\) — these do **not** match, which makes sense: Worked Examples 1 and 4 used two independently-chosen Fermi level positions (\(0.20\) eV below \(E_C\) and \(0.35\) eV above \(E_V\)) that do not correspond to the *same* physical sample. The mass action law only holds when \(n_0\) and \(p_0\) are computed from the *same* self-consistent Fermi level in the *same* sample — a caution worth remembering before combining numbers from different problems.
+    **Solution:** \(n_0p_0\approx(1.24\times10^{16})(1.4\times10^{13})\approx1.7\times10^{29}\ \text{cm}^{-6}\). Comparing to \(n_i^2\approx(9.65\times10^9)^2\approx9.3\times10^{19}\ \text{cm}^{-6}\) — these do **not** match, which makes sense: Worked Examples 1 and 4 used two independently-chosen Fermi level positions (\(0.20\) eV below \(E_C\) and \(0.35\) eV above \(E_V\)) that do not correspond to the *same* physical sample. The mass action law only holds when \(n_0\) and \(p_0\) are computed from the *same* self-consistent Fermi level in the *same* sample — a caution worth remembering before combining numbers from different problems.
 
 !!! example "Worked Example 6 — GaAs Intrinsic Carrier Concentration"
     Using GaAs's \(N_C\approx4.35\times10^{17}\ \text{cm}^{-3}\), \(N_V\approx8.3\times10^{18}\ \text{cm}^{-3}\), and \(E_g=1.42\) eV at 300 K, estimate \(n_i\).

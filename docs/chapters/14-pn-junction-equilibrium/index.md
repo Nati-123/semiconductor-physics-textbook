@@ -98,7 +98,7 @@ flowchart TD
 
 ### Why the Junction Depletes Rather Than Accumulates
 
-At the instant of contact, holes see a huge concentration gradient — abundant on the p-side, scarce on the n-side — and diffuse across the junction into the n-side. Symmetrically, electrons diffuse from the n-side into the p-side. Once a hole crosses into the n-side, it is a minority carrier surrounded by a sea of electrons and recombines almost immediately; the same happens to electrons that cross into the p-side. The net effect near the junction is a thin layer, on both sides of \(x=0\), that has been swept nearly clean of *mobile* carriers — this is the **depletion region** (also called the space-charge region).
+At the instant of contact, holes see a huge concentration gradient — abundant on the p-side, scarce on the n-side — and diffuse across the junction into the n-side. Symmetrically, electrons diffuse from the n-side into the p-side. Once a hole crosses into the n-side, it is a minority carrier surrounded by a sea of electrons; it diffuses on for roughly a diffusion length (Chapter 13) before recombining, and the same happens to electrons that cross into the p-side. What matters for the junction is what is left behind: a thin layer, on both sides of \(x=0\), that has been left nearly clean of *mobile* carriers because they diffused away — this is the **depletion region** (also called the space-charge region).
 
 Crucially, the *fixed* ionized dopant atoms do not move — only the mobile electrons and holes that originally neutralized them are gone. On the p-side of the depletion region, the exposed ionized acceptors (\(N_A^-\)) leave a net *negative* charge; on the n-side, the exposed ionized donors (\(N_D^+\)) leave a net *positive* charge. This exposed, uncompensated charge is precisely what creates the electric field that eventually halts further diffusion.
 
@@ -127,7 +127,7 @@ Real depletion regions have a smooth, continuous transition rather than a knife-
     Why is the region near the junction called the *depletion* region rather than an *accumulation* region — why doesn't diffusing charge simply pile up at the interface?
 
 ??? question "Concept Check — click to reveal answer"
-    Diffusing holes that cross into the n-side, and diffusing electrons that cross into the p-side, are minority carriers surrounded by an abundance of the opposite carrier type, so they recombine almost immediately rather than accumulating. What is left behind near the junction is not extra mobile charge but a *shortage* of mobile carriers — the fixed ionized dopant ions that those carriers used to neutralize are now exposed, uncompensated, which is why the region is depleted rather than enriched.
+    Diffusing holes that cross into the n-side, and diffusing electrons that cross into the p-side, become minority carriers that spread out and recombine over a diffusion length in the neutral regions, rather than piling up at the interface. What is left behind near the junction is not extra mobile charge but a *shortage* of mobile carriers — the fixed ionized dopant ions that those carriers used to neutralize are now exposed, uncompensated, which is why the region is depleted rather than enriched.
 
 How good is the abrupt-edge idealization above, really? The next MicroSim answers that directly, by plotting the real, smoothly-varying carrier concentration alongside the depletion approximation's idealized step — letting you see, rather than just assert, that the approximation is a genuinely good one for realistic doping levels.
 
@@ -229,7 +229,7 @@ Integrating Poisson's equation once, using \(E=0\) at both depletion edges (the 
 E(x) = \begin{cases} -\dfrac{qN_A}{\varepsilon}(x+x_p) & -x_p\le x\le 0 \\[4pt] \dfrac{qN_D}{\varepsilon}(x-x_n) & 0\le x\le x_n \end{cases}
 \]
 
-This describes a **triangular field profile**: \(E(x)\) rises linearly in magnitude from zero at \(x=-x_p\) to a peak at the metallurgical junction \(x=0\), then falls linearly back to zero at \(x=x_n\). Because \(\rho(x)\) is continuous in magnitude terms across \(x=0\) only through the charge-neutrality condition, the field is continuous there too, with peak magnitude:
+This describes a **triangular field profile**: \(E(x)\) rises linearly in magnitude from zero at \(x=-x_p\) to a peak at the metallurgical junction \(x=0\), then falls linearly back to zero at \(x=x_n\). Because there is no sheet of charge at the metallurgical junction (\(\rho\) has a finite step there, not a delta function), the field is continuous across \(x=0\), with peak magnitude:
 
 \[
 E_{max} = \frac{qN_Ax_p}{\varepsilon} = \frac{qN_Dx_n}{\varepsilon}
@@ -327,7 +327,7 @@ where:
 - \(A\) is the cross-sectional area of the junction
 - \(W\) is the depletion width computed in the previous section
 
-Because \(W\) itself depends on the applied voltage across the junction (Chapter 15 shows that an applied bias \(V_A\) simply replaces \(V_{bi}\) with \(V_{bi}-V_A\) in the depletion-width formula), \(C_j\) is not a fixed capacitance but a *voltage-dependent* one: reverse bias widens \(W\) and lowers \(C_j\); forward bias narrows \(W\) and raises \(C_j\). This voltage tunability is deliberately exploited in **varactor diodes**, used as electronically-tunable capacitors in RF oscillators and tuning circuits — one of the most direct practical applications of everything derived in this chapter.
+Because \(W\) itself depends on the applied voltage across the junction (Chapter 15 shows that an applied bias \(V_A\) simply replaces \(V_{bi}\) with \(V_{bi}-V_A\) in the depletion-width formula), \(C_j\) is not a fixed capacitance but a *voltage-dependent* one: reverse bias widens \(W\) and lowers \(C_j\); modest forward bias narrows \(W\) and raises \(C_j\), although this formula stops being accurate as the bias approaches \(V_{bi}\), where the depletion approximation fails and diffusion capacitance dominates. This voltage tunability is deliberately exploited in **varactor diodes**, used as electronically-tunable capacitors in RF oscillators and tuning circuits — one of the most direct practical applications of everything derived in this chapter.
 
 #### Diagram: Junction Capacitance Explorer
 

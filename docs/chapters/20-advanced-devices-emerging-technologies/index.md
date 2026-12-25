@@ -225,13 +225,13 @@ the strong \(E_{crit}^3\) dependence means a material with even a modestly highe
 !!! example "Worked Example 3 — SiC vs. Silicon Specific On-Resistance"
     Compare specific on-resistance at \(V_{BR}=1200\ \text{V}\) for silicon (\(\mu_n=1350\ \text{cm}^2/\text{V}\cdot\text{s}\), \(E_{crit}=3\times10^5\ \text{V/cm}\), \(\varepsilon_s=1.035\times10^{-12}\ \text{F/cm}\)) versus SiC (\(\mu_n=900\ \text{cm}^2/\text{V}\cdot\text{s}\), \(E_{crit}=2.5\times10^6\ \text{V/cm}\), \(\varepsilon_s=0.917\times10^{-12}\ \text{F/cm}\)).
 
-    **Solution:** Silicon: \(R_{on,sp}=4(1200)^2/[(1350)(1.035\times10^{-12})(3\times10^5)^3]\approx0.163\ \Omega\cdot\text{cm}^2\). SiC: \(R_{on,sp}=4(1200)^2/[(900)(0.917\times10^{-12})(2.5\times10^6)^3]\approx0.0004\ \Omega\cdot\text{cm}^2\). Despite SiC's lower mobility, its critical field is roughly 8 times higher, and since \(R_{on,sp}\propto1/E_{crit}^3\), SiC achieves roughly 400 times lower specific on-resistance at the same 1200 V rating.
+    **Solution:** Silicon: \(R_{on,sp}=4(1200)^2/[(1350)(1.035\times10^{-12})(3\times10^5)^3]\approx0.153\ \Omega\cdot\text{cm}^2\). SiC: \(R_{on,sp}=4(1200)^2/[(900)(0.917\times10^{-12})(2.5\times10^6)^3]\approx0.0004\ \Omega\cdot\text{cm}^2\). Despite SiC's lower mobility, its critical field is roughly 8 times higher, and since \(R_{on,sp}\propto1/E_{crit}^3\), SiC achieves roughly 340 times lower specific on-resistance at the same 1200 V rating.
 
 !!! question "Concept Check"
     Why does a material's critical field matter so much more than its mobility in the specific on-resistance formula?
 
 ??? question "Concept Check — click to reveal answer"
-    Because \(R_{on,sp}\propto1/(\mu_nE_{crit}^3)\) — mobility enters only linearly (in the denominator), while critical field enters cubed. A material with three times the critical field but half the mobility still wins by roughly a factor of \(3^3/0.5=54\), which is exactly why wide-bandgap materials dominate power electronics despite SiC and GaN not always having the highest carrier mobility of all semiconductors.
+    Because \(R_{on,sp}\propto1/(\mu_nE_{crit}^3)\) — mobility enters only linearly (in the denominator), while critical field enters cubed. A material with three times the critical field but half the mobility still wins by roughly a factor of \(3^3\times0.5=13.5\), which is exactly why wide-bandgap materials dominate power electronics despite SiC and GaN not always having the highest carrier mobility of all semiconductors.
 
 **Compound semiconductor devices** extend beyond wide-bandgap power materials to the broader family of compound semiconductors (Chapter 7) used for their electronic and optical properties: gallium arsenide (Chapter 7's GaAs) for high-frequency and optical devices, and **Indium Phosphide (InP)** for the highest-speed optical communication devices, where InP's very high electron mobility and directly-tunable band gap support the laser diodes and photodetectors used in fiber-optic networks.
 
@@ -363,7 +363,7 @@ except now \(L\) is the physical size of the nanocrystal, not an abstract textbo
     **Solution:**
 
     \[
-    E_1 = \frac{(1)^2(6.63\times10^{-34})^2}{8(0.067)(9.11\times10^{-31})(5\times10^{-9})^2} \approx 2.2\times10^{-19}\ \text{J} \approx 1.37\ \text{eV}
+    E_1 = \frac{(1)^2(6.63\times10^{-34})^2}{8(0.067)(9.11\times10^{-31})(5\times10^{-9})^2} \approx 3.6\times10^{-20}\ \text{J} \approx 0.225\ \text{eV}
     \]
 
     This confinement energy adds directly to the bulk band gap, shifting emission to shorter wavelength (higher photon energy) than the same material's bulk LED — smaller dots shift emission even further, which is exactly how quantum dot displays tune color by nanocrystal size alone.
@@ -467,12 +467,12 @@ See the [Chapter 20 Glossary](glossary.md) for full definitions of every term in
     **Solution:** Solving \(N=N_0\cdot2^{(t-t_0)/T}\) for \(N_0\): \(N_0=N/2^{(2025-2005)/2}=N/2^{10}=(1\times10^{10})/1024\approx9.77\times10^6\) transistors — a reminder of just how large a factor a 20-year, 2-year-doubling scaling trend represents (roughly 1000×).
 
 !!! example "Worked Example 7 — GaN vs. Silicon Power Density"
-    Using Worked Example 3's result that SiC achieves roughly 400× lower \(R_{on,sp}\) than silicon at 1200 V, and noting GaN's critical field is roughly 30% higher still than SiC's, qualitatively estimate whether GaN would offer an even larger improvement over silicon at the same voltage rating.
+    Using Worked Example 3's result that SiC achieves roughly 340× lower \(R_{on,sp}\) than silicon at 1200 V, and noting GaN's critical field is roughly 30% higher still than SiC's, qualitatively estimate whether GaN would offer an even larger improvement over silicon at the same voltage rating.
 
     **Solution:** Since \(R_{on,sp}\propto1/E_{crit}^3\), a 30% higher critical field gives roughly \((1.3)^3\approx2.2\times\) further improvement beyond SiC, so GaN would be expected to offer noticeably (roughly double) the improvement over silicon that SiC already provides — consistent with GaN's use in the most aggressive high-frequency, high-efficiency power applications.
 
 !!! example "Worked Example 8 — Quantum Dot Size for a Target Color Shift"
-    Using the same effective mass as Worked Example 5, find the quantum dot diameter \(L\) needed to produce exactly half the confinement energy found there (\(E_1\approx0.685\ \text{eV}\)).
+    Using the same effective mass as Worked Example 5, find the quantum dot diameter \(L\) needed to produce exactly half the confinement energy found there (\(E_1\approx0.225\ \text{eV}\), so the target is \(\approx0.112\ \text{eV}\)).
 
     **Solution:** Since \(E_n\propto1/L^2\), halving \(E_1\) requires \(L\) to increase by a factor of \(\sqrt{2}\): \(L=5\ \text{nm}\times\sqrt{2}\approx7.07\ \text{nm}\) — a modest 40% increase in dot diameter is enough to halve the confinement energy, illustrating just how sensitively quantum dot emission color depends on nanocrystal size.
 

@@ -621,9 +621,9 @@ A unit you will meet in nearly every chapter from here forward is the **electron
     **Solution:** \(\partial V/\partial x = 4x\), \(\partial V/\partial y = 3\), \(\partial V/\partial z = 0\). So \(\vec{E} = -(4x\hat{x}+3\hat{y}+0\hat{z})\ \text{V/m}\).
 
 !!! example "Example 9 — Coulomb's Law"
-    Two point charges, \(q_1=+3\) nC and \(q_2=-2\) nC, are separated by \(r=2\) nm. Find the force between them.
+    A proton (\(q_1=+e\)) and an electron (\(q_2=-e\)) are separated by \(r=0.5\) nm. Find the force between them.
 
-    **Solution:** \(F = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r^2} = (8.99\times10^9)\dfrac{(3\times10^{-9})(2\times10^{-9})}{(2\times10^{-9})^2} = 1.35\times10^{-2}\ \text{N}\) (attractive, since the charges have opposite signs).
+    **Solution:** \(F = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r^2} = (8.99\times10^9)\dfrac{(1.602\times10^{-19})^2}{(0.5\times10^{-9})^2} \approx 9.2\times10^{-10}\ \text{N}\) (attractive, since the charges have opposite signs).
 
 !!! example "Example 10 — Gauss's Law"
     A spherical Gaussian surface of radius \(r = 0.5\) nm encloses a net charge of \(Q_{\text{enc}} = +e\). Find the total electric flux through the surface.

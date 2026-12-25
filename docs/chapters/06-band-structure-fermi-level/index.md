@@ -126,7 +126,7 @@ A sharply-curved band (large \(d^2E/dk^2\)) has a *small* effective mass, meanin
 
 | Material | Electron effective mass \(m_e^*/m_0\) | Bandgap type |
 |---|---|---|
-| Silicon (Si) | \(\approx 0.26\) (density-of-states value) | Indirect |
+| Silicon (Si) | \(\approx 0.26\) (conductivity value; the density-of-states value is \(\approx1.08\)) | Indirect |
 | Germanium (Ge) | \(\approx 0.12\) (density-of-states value) | Indirect |
 | Gallium Arsenide (GaAs) | \(\approx 0.067\) | Direct |
 
@@ -175,7 +175,7 @@ Both functions vanish exactly at the band edge and grow as a square root moving 
     **Solution:** With \(m_e^*=0.26(9.11\times10^{-31}\ \text{kg})=2.37\times10^{-31}\) kg and \(E-E_c=0.025\ \text{eV}=4.0\times10^{-21}\) J:
 
     \[
-    g_c(E) = \frac{1}{2\pi^2}\left(\frac{2(2.37\times10^{-31})}{(1.055\times10^{-34})^2}\right)^{3/2}\sqrt{4.0\times10^{-21}} \approx 1.8\times10^{56}\ \text{J}^{-1}\text{m}^{-3}
+    g_c(E) = \frac{1}{2\pi^2}\left(\frac{2(2.37\times10^{-31})}{(1.055\times10^{-34})^2}\right)^{3/2}\sqrt{4.0\times10^{-21}} \approx 8.9\times10^{44}\ \text{J}^{-1}\text{m}^{-3}
     \]
 
     Converting to more convenient units (per eV per cm\(^3\)) gives roughly \(g_c \approx 1.8\times10^{18}\ \text{eV}^{-1}\text{cm}^{-3}\) — a huge number of available states, though (as Chapter 9 will show) only a small fraction are actually occupied at room temperature.
